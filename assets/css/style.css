@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0px;
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+}
+
+th,
+td {
+  padding: 5px;
+  border: 2px solid lightgray;
+}
+
+tbody tr:nth-of-type(7) th {
+  font-style: normal;
+}
+
+th {
+  font-style: italic;
+  color: rgb(21, 108, 156);
+}
+td {
+  text-align: center;
+  font-weight: bold;
+  color: rgb(21, 108, 156);
+}
+
+table tr td:last-child {
+  text-align: left;
+  background-color: white;
+  font-weight: normal;
+  color: inherit;
+}
